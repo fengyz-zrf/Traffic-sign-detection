@@ -1,4 +1,16 @@
+# 忽略运行缓存
+.vscode/
+__pycache__/
+*.pyc
+
+# 忽略大型数据和测试集
 data/
+test_images/
+
+# 忽略模型权重文件（超过100MB无法直接上传）
+*.pth
+
+# 忽略表格数据
 *.csv
-*.png
 *.ods
+
